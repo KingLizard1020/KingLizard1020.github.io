@@ -15,7 +15,7 @@ jobs:
           fetch-depth: 0
       - name: Keep git attribution on the repo owner
         run: python3 scripts/check-attribution.py
-      - uses: actions/setup-node@v4
+      - uses: actions/setup-node@v7
         with:
           node-version: "22"
       - uses: actions/setup-python@v5
