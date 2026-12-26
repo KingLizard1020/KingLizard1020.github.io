@@ -6,7 +6,7 @@
     <title>Kailash Nelson</title>
     <meta
       name="description"
-      content="Software engineer with production distributed-systems experience, an applied CS/EE foundation, and six years of entrepreneurship."
+      content="Software engineer building data ingestion pipelines and web scrapers, with a CS/EE foundation and applied machine learning."
     />
     <link rel="canonical" href="https://kailashnelson.com/" />
     <meta name="author" content="Kailash Nelson" />
@@ -22,7 +22,7 @@
     <meta property="og:title" content="Kailash Nelson" />
     <meta
       property="og:description"
-      content="Software engineer with production distributed-systems experience, an applied CS/EE foundation, and six years of entrepreneurship."
+      content="Software engineer building data ingestion pipelines and web scrapers, with a CS/EE foundation and applied machine learning."
     />
     <meta property="og:url" content="https://kailashnelson.com/" />
     <meta property="og:image" content="https://kailashnelson.com/og-image.png" />
@@ -32,7 +32,7 @@
     <meta name="twitter:title" content="Kailash Nelson" />
     <meta
       name="twitter:description"
-      content="Software engineer with production distributed-systems experience, an applied CS/EE foundation, and six years of entrepreneurship."
+      content="Software engineer building data ingestion pipelines and web scrapers, with a CS/EE foundation and applied machine learning."
     />
     <meta name="twitter:image" content="https://kailashnelson.com/og-image.png" />
     <script>
@@ -54,7 +54,11 @@
         "name": "Kailash Nelson",
         "url": "https://kailashnelson.com/",
         "email": "mailto:kailashnelson1020@gmail.com",
-        "jobTitle": "Software engineer",
+        "jobTitle": "Software Engineer",
+        "worksFor": {
+          "@type": "Organization",
+          "name": "TEAM Services Group"
+        },
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Golden",
@@ -99,62 +103,40 @@
       <div class="wrap">
         <h1 class="name">Kailash Nelson</h1>
         <p class="tagline">
-          Software engineer with production distributed-systems experience, applied ML/CS/EE foundation, and 6+ years of entrepreneurship.
+          <!-- resume:summary -->
+          Software engineer building data ingestion pipelines and web scrapers, with a CS/EE foundation and applied machine learning.
+          <!-- /resume:summary -->
         </p>
+        <!-- resume:contact -->
         <ul class="contact">
           <li>Golden, CO</li>
           <li><a href="mailto:kailashnelson1020@gmail.com">kailashnelson1020@gmail.com</a></li>
           <li><a href="https://www.linkedin.com/in/kailashnelson" rel="me noopener noreferrer" target="_blank">LinkedIn</a></li>
           <li><a href="https://github.com/KingLizard1020" rel="me noopener noreferrer" target="_blank">GitHub</a></li>
         </ul>
+          <!-- /resume:contact -->
       </div>
     </div>
 
     <main id="main">
       <div class="wrap">
-        <section class="section" aria-labelledby="education">
-          <h2 class="section-title" id="education">Education</h2>
-          <div class="role">
-            <div class="role-head">
-              <div>
-                <span class="role-title">Colorado School of Mines</span>
-                <span class="meta"> · Golden, CO</span>
-              </div>
-              <span class="dates">May 2026</span>
-            </div>
-            <p class="degree">B.S. in Computer Science · Minor in Electrical Engineering</p>
-            <ul class="bullets">
-              <li>Global Engineering: Study abroad at Budapest University of Technology (Fall 2025) and SKEMA Business School (Fall 2022)</li>
-              <li>Coursework (Software): Operating Systems, AI, ML, Algorithms, Programming Languages, Computer Organization, DBMS</li>
-              <li>Coursework (Hardware): Circuits, Digital Logic, VLSI Design, Embedded Engineering</li>
-            </ul>
-          </div>
-        </section>
-
-        <section class="section" aria-labelledby="skills">
-          <h2 class="section-title" id="skills">Technical Skills</h2>
-          <dl class="skills">
-            <div>
-              <dt>Languages</dt>
-              <dd>Ruby, Python, C++, C, Java, JavaScript/TypeScript/HTML/CSS, Swift, Kotlin, Verilog, RISC-V Assembly, MySQL, PostgreSQL</dd>
-            </div>
-            <div>
-              <dt>Hardware &amp; Embedded</dt>
-              <dd>Quartus Prime, Arduino, Hardware Testing, System Architectures, Embedded Design</dd>
-            </div>
-            <div>
-              <dt>DevOps &amp; Tools</dt>
-              <dd>Temporal, Kubernetes, Helm, Datadog, Sentry, Incident.io, Sidekiq, AWS, Docker, Linux, Git, Vault, REST APIs, PayPal, MongoDB</dd>
-            </div>
-            <div>
-              <dt>Frameworks &amp; Libraries</dt>
-              <dd>Sinatra, ActiveRecord, React, Flutter, PyTorch, pandas, scikit-learn</dd>
-            </div>
-          </dl>
-        </section>
-
         <section class="section" aria-labelledby="experience">
           <h2 class="section-title" id="experience">Professional Experience</h2>
+          <!-- resume:experience -->
+          <article class="role">
+            <div class="role-head">
+              <div>
+                <span class="role-title">Software Engineer</span>
+                <span class="meta"> · TEAM Services Group · Denver, CO</span>
+              </div>
+              <span class="dates">Oct 2026 – Present</span>
+            </div>
+            <ul class="bullets">
+              <li>Create and maintain a reliable data ingestion platform that brings in data from APIs and servers.</li>
+              <li>Build web scrapers to collect data for the platform.</li>
+              <li>Work on cloud optimization for the platform.</li>
+            </ul>
+          </article>
 
           <article class="role">
             <div class="role-head">
@@ -195,15 +177,44 @@
               <span class="dates">Oct 2018 – Apr 2024</span>
             </div>
             <ul class="bullets">
-              <li>Built and scaled a premier electronics repair brand serving 500+ clients with enterprise-grade SLAs.</li>
+              <li>Founded and ran an electronics repair business serving 500+ clients.</li>
               <li>Shipped and maintained a React booking platform with PayPal billing to automate customer intake and status updates; later migrated it to <a href="https://kailashnelson1020.wixsite.com/mysite" rel="noopener noreferrer" target="_blank">Wix</a> so the site would stay online after I stopped taking repairs.</li>
             </ul>
           </article>
+          <!-- /resume:experience -->
+        </section>
+
+        <section class="section" aria-labelledby="skills">
+          <h2 class="section-title" id="skills">Technical Skills</h2>
+          <!-- resume:skills -->
+          <dl class="skills">
+            <div>
+              <dt>Languages</dt>
+              <dd>Python, Ruby, C++, C, Java, JavaScript, TypeScript, HTML/CSS, Swift, Kotlin, Verilog, RISC-V Assembly</dd>
+            </div>
+            <div>
+              <dt>Data</dt>
+              <dd>Data Ingestion, Web Scraping, Data Modeling, PostgreSQL, MySQL, MongoDB, pandas</dd>
+            </div>
+            <div>
+              <dt>Cloud &amp; Tools</dt>
+              <dd>AWS, Docker, Kubernetes, Helm, Temporal, Datadog, Sentry, Incident.io, Sidekiq, Vault, Linux, Git, REST APIs</dd>
+            </div>
+            <div>
+              <dt>Frameworks &amp; Libraries</dt>
+              <dd>Sinatra, ActiveRecord, React, Flutter, PyTorch, scikit-learn, PayPal</dd>
+            </div>
+            <div>
+              <dt>Hardware &amp; Embedded</dt>
+              <dd>Quartus Prime, Arduino, Hardware Testing, System Architectures, Embedded Design</dd>
+            </div>
+          </dl>
+          <!-- /resume:skills -->
         </section>
 
         <section class="section project-index" aria-labelledby="projects">
           <h2 class="section-title" id="projects">Technical Projects</h2>
-
+          <!-- resume:projects -->
           <article class="project">
             <div class="project-head">
               <div>
@@ -251,11 +262,33 @@
               <li>Automated bulb placement for Akari puzzles using backtracking with aggressive pruning; validated inputs and surfaced conflicting constraints.</li>
             </ul>
           </article>
+          <!-- /resume:projects -->
+        </section>
+
+        <section class="section" aria-labelledby="education">
+          <h2 class="section-title" id="education">Education</h2>
+          <!-- resume:education -->
+          <div class="role">
+            <div class="role-head">
+              <div>
+                <span class="role-title">Colorado School of Mines</span>
+                <span class="meta"> · Golden, CO</span>
+              </div>
+              <span class="dates">May 2026</span>
+            </div>
+            <p class="degree">B.S. in Computer Science · Minor in Electrical Engineering</p>
+            <ul class="bullets">
+              <li>Global Engineering: Study abroad at Budapest University of Technology (Fall 2025) and SKEMA Business School (Fall 2022)</li>
+              <li>Coursework (Software): Operating Systems, AI, ML, Algorithms, Programming Languages, Computer Organization, DBMS</li>
+              <li>Coursework (Hardware): Circuits, Digital Logic, VLSI Design, Embedded Engineering</li>
+            </ul>
+          </div>
+          <!-- /resume:education -->
         </section>
 
         <section class="section" aria-labelledby="leadership">
           <h2 class="section-title" id="leadership">Leadership &amp; Involvement</h2>
-
+          <!-- resume:leadership -->
           <article class="lead">
             <div class="role-head">
               <div>
@@ -265,7 +298,7 @@
               <span class="dates">Jan 2023 – Feb 2025</span>
             </div>
             <ul class="bullets">
-              <li>Managed enterprise-grade network hardware, ISP relationships, and verification testing for 40+ residents; reduced downtime via proactive monitoring and documented swap procedures.</li>
+              <li>Managed network hardware, ISP relationships, and verification testing for 40+ residents; reduced downtime via proactive monitoring and documented swap procedures.</li>
             </ul>
           </article>
 
@@ -275,12 +308,13 @@
                 <span class="role-title">Treasurer</span>
                 <span class="meta"> · Mines Botanical Society · Golden, CO</span>
               </div>
-              <span class="dates">Dec 2025 – Present</span>
+              <span class="dates">Dec 2025 – May 2026</span>
             </div>
             <ul class="bullets">
-              <li>Steward club finances and sponsorships for programs linking engineering practice with ecological understanding.</li>
+              <li>Stewarded club finances and sponsorships for programs linking engineering practice with ecological understanding.</li>
             </ul>
           </article>
+          <!-- /resume:leadership -->
         </section>
       </div>
     </main>
