@@ -23,3 +23,6 @@ exclude:
   - scripts
   - .htmlvalidate.json
   - .github
+# Jekyll skips dot-folders by default; publish .well-known/security.txt.
+include:
+  - .well-known
